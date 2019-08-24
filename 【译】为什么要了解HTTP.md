@@ -12,9 +12,7 @@ HTTP就是超文本传输协议(Hypertext Transfer Protocol)，他是一个为�
 ## HTTP是如何工作的？
 ![HTTP是如何工作的？](https://github.com/xingorg1/To-translate-documents/blob/dev_http_gjf_20190809/http/images/http-flowchart.png?raw=true)
 
-
 HTTP通信发生在客户端和服务器之间。客户端发起HTTP请求，服务器响应客户端的请求。你的web浏览器就是一个HTTP客户端。当你浏览一个web页面的时候，你的浏览器发送一个HTTP请求到一个能响应的服务器上，它（几乎）就是这么简单。
-
 
 事实上，一个简单的web页面通常由多个请求组成。通常情况下，一个请求由一些HTML发起，然后服务器响应这个HTML请求。浏览器开始渲染这个页面，紧接着会发起更多渲染这个页面时所需的其他资源的请求 —— 像JavaScript文件、CSS文件和图片等的请求。  
 
@@ -27,10 +25,7 @@ Host: raddevon.com
 User-Agent: curl/7.54.0
 Accept: */*
 ```
-
-
 当你在地址栏输入“raddevon.com”并按下回车后，你的浏览器就会发送这个请求到我的主机上，以下是部分内容：
-
 
 * ```GET``` —— 请求方法。它告诉服务器这个请求想要做什么。这个请求希望服务器能够返回一些数据。MDN有一个很好的[请求方法参照表](https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods)。  
 
